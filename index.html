@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DONA</title>
+    <link href="https://fonts.googleapis.com/css2?family=Modak&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="donastyle.css">
+</head>
+
+<body>
+
+    <!-- LOGIN POPUP -->
+    <div id="login-popup" class="login-overlay">
+        <a href="#" class="popup-overlay"></a>
+        <div class="login-box">
+            <a href="#" class="close-popup">&times;</a>
+            <h2>Welcome Back!</h2>
+            <p>A Little Bite of Happiness</p>
+
+            <form id="login-form">
+                <input type="text" id="login-username" placeholder="Username or Email" required>
+                <input type="password" id="login-password" placeholder="Password" required>
+                <a href="forgot-password.html" class="forgot">Forgot Password?</a>
+                <button type="submit">LOGIN</button>
+                <p id="login-message"></p>
+            </form>
+
+            <div class="register">
+                Don't have an account?
+                <a href="register.html">Create Account</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- HOME -->
+    <section class="home-section" id="home">
+        <video class="video" autoplay muted playsinline>
+            <source src="n.MP4" type="video/mp4">
+        </video>
+
+        <div class="logo">
+            <h1><span>D</span><span>O</span><span>N</span><span>A</span></h1>
+            <p>A LITTLE BITE OF HAPPINESS</p>
+            <div class="hero-buttons">
+                <a href="#menu" class="explore-btn">EXPLORE MENU</a>
+                <a href="#login-popup" class="login-btn">LOGIN</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <a href="#home" class="nav-logo">DONA</a>
+
+        <div class="nav-links">
+            <a href="#home">HOME</a>
+            <a href="#menu">MENU</a>
+            <a href="#boxes">BOXES</a>
+            <a href="#about">ABOUT</a>
+            <a href="#contact">CONTACT</a>
+        </div>
+
+        <div class="nav-actions">
+            <a href="#login-popup" class="login-nav" id="nav-login">LOGIN</a>
+            <a href="cart.html" class="cart-nav" title="Shopping Cart">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="9" cy="21" r="1"/>
+                    <circle cx="19" cy="21" r="1"/>
+                    <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/>
+                </svg>
+            </a>
+        </div>
+    </nav>
+
+    <!-- MENU -->
+    <section class="menu-section" id="menu">
+        <div class="floating-donuts">
+            <span class="mini-donut one"></span>
+            <span class="mini-donut two"></span>
+            <span class="mini-donut three"></span>
+            <span class="mini-donut four"></span>
+            <span class="mini-donut five"></span>
+            <span class="mini-donut six"></span>
+            <span class="mini-donut seven"></span>
+            <span class="mini-donut eight"></span>
+            <span class="mini-donut nine"></span>
+            <span class="mini-donut ten"></span>
+            <span class="mini-donut eleven"></span>
+            <span class="mini-donut twelve"></span>
+        </div>
+
+        <div class="menu-heading">
+            <h2>OUR SWEET MENU</h2>
+            <span>Find your little moment of happiness.</span>
+        </div>
+
+        <div class="menu-filters" id="menu-categories">
+
+            <!-- SWEET MOOD BOX -->
+            <div class="menu-feature mood-feature">
+                <div class="mood-content">
+                    <span class="mood-label">A LITTLE MOMENT FOR YOU</span>
+                    <h3>WHAT'S YOUR<br><em>SWEET MOOD?</em></h3>
+                    <p>Choose your mood, find your favorite treat.</p>
+                </div>
+
+                <div class="mood-options">
+                    <a href="#classic-menu" class="mood-card mood-classic">
+                        <span class="mood-image">
+                            <img src="o.png" alt="Classic donut">
+                        </span>
+                        <h4>CLASSIC</h4>
+                        <small>Simply sweet</small>
+                    </a>
+
+                    <a href="#chocolate-menu" class="mood-card mood-choco">
+                        <span class="mood-image">
+                            <img src="chocola.png" alt="Chocolate donut">
+                        </span>
+                        <h4>CHOCOLATE</h4>
+                        <small>Rich & dreamy</small>
+                    </a>
+
+                    <a href="#fruity-menu" class="mood-card mood-fruity">
+                        <span class="mood-image">
+                            <img src="fruty.png" alt="Fruity donut">
+                        </span>
+                        <h4>FRUITY</h4>
+                        <small>Fresh & lovely</small>
+                    </a>
+                </div>
+            </div>
+
+            <!-- CLASSIC -->
+            <div class="menu-category" id="classic-menu">
+                <div class="category-heading">
+                    <span>THE ORIGINAL FAVORITES</span>
+                    <h3>Classic Donuts</h3>
+                    <p>Simple, soft and always delicious.</p>
+                </div>
+
+                <div class="menu-grid">
+                    <article class="donut-card classic">
+                        <img src="cla2.jpeg" alt="Classic donut">
+                        <div class="donut-info">
+                            <h3>Vanilla Dream</h3>
+                            <p>$3.50</p>
+                            <button class="add-cart">ADD TO CART</button>
+                        </div>
+                    </article>
+
+                    <article class="donut-card classic">
+                        <img src="3.jpg" alt="Classic donut">
+                        <div class="donut-info">
+                            <h3>caramel Sugar</h3>
+                            <p>$3.50</p>
+                            <button class="add-cart">ADD TO CART</button>
+                        </div>
+                    </article>
+
+                    <article class="donut-card classic">
+                        <img src="cla3.jpeg" alt="Classic donut">
+                        <div class="donut-info">
+                            <h3>Honey Glaze</h3>
+                            <p>$3.75</p>
+                            <button class="add-cart">ADD TO CART</button>
+                        </div>
+                    </article>
+
+                    <article class="donut-card classic">
+                        <img src="cla1.jpeg" alt="Classic donut">
+                        <div class="donut-info">
+                            <h3>Sugar Cloud</h3>
+                            <p>$3.50</p>
+                            <button class="add-cart">ADD TO CART</button>
+                        </div>
+                    </article>
+                </div>
+
+                <a class="back-to-menu" href="#menu">↑ BACK TO MENU</a>
+            </div>
+
+            <!-- CHOCOLATE -->
+            <div class="menu-category chocolate-category" id="chocolate-menu">
+                <div class="category-heading">
+                    <span>FOR THE CHOCO LOVERS</span>
+                    <h3>Chocolate Heaven</h3>
+                    <p>Rich, dreamy and full of chocolate.</p>
+                </div>
+
+                <div class="menu-grid">
+                    <article class="donut-card chocolate">
+                        <img src="2.jpg" alt="Chocolate donut">
+                        <div class="donut-info">
+                            <h3>Double Chocolate</h3>
+                            <p>$4.25</p>
+                            <button class="add-cart">ADD TO CART</button>
+                        </div>
+                    </article>
+
+                    <article class="donut-card lotus">
+                        <img src="4.jpeg" alt="Lotus chocolate donut">
+                        <div class="donut-info">
+                            <h3>Lotus Chocolate</h3>
+                            <p>$4.00</p>
+                            <button class="add-cart">ADD TO CART</button>
+                        </div>
+                    </article>
+
+                    <article class="donut-card kinder">
+                        <img src="5.jpeg" alt="Kinder chocolate donut">
+                        <div class="donut-info">
+                            <h3>Kinder Chocolate</h3>
+                            <p>$4.25</p>
+                            <button class="add-cart">ADD TO CART</button>
+                        </div>
+                    </article>
+
+                    <article class="donut-card chocolate">
+                        <img src="44.jpg" alt="Mixed berries and chocolate donut">
+                        <div class="donut-info">
+                            <h3>Mixed Berries & Chocolate</h3>
+                            <p>$4.50</p>
+                            <button class="add-cart">ADD TO CART</button>
+                        </div>
+                    </article>
+                </div>
+
+                <a class="back-to-menu" href="#menu">↑ BACK TO MENU</a>
+            </div>
+
+            <!-- FRUITY -->
+            <div class="menu-category fruity-category" id="fruity-menu">
+                <div class="category-heading">
+                    <span>FRESH & FRUITY</span>
+                    <h3>Fruity Feelings</h3>
+                    <p>A little fruity twist in every bite.</p>
+                </div>
+
+                <div class="menu-grid">
+                    <article class="donut-card strawberry">
+                        <img src="8.jpeg" alt="Strawberry donut">
+                        <div class="donut-info">
+                            <h3>Strawberry Kiss</h3>
+                            <p>$4.00</p>
+                            <button class="add-cart">ADD TO CART</button>
+                        </div>
+                    </article>
+
+                    <article class="donut-card blueberry">
+                        <img src="6.jpeg" alt="Blueberry donut">
+                        <div class="donut-info">
+                            <h3>Blueberry Bliss</h3>
+                            <p>$4.00</p>
+                            <button class="add-cart">ADD TO CART</button>
+                        </div>
+                    </article>
+
+                    <article class="donut-card peach">
+                        <img src="555.jpg" alt="Peach donut">
+                        <div class="donut-info">
+                            <h3>Peachy Love</h3>
+                            <p>$4.25</p>
+                            <button class="add-cart">ADD TO CART</button>
+                        </div>
+                    </article>
+
+                    <article class="donut-card lemon">
+                        <img src="9.jpg" alt="Lemon donut">
+                        <div class="donut-info">
+                            <h3>Lemon Zest</h3>
+                            <p>$4.00</p>
+                            <button class="add-cart">ADD TO CART</button>
+                        </div>
+                    </article>
+                </div>
+
+                <a class="back-to-menu" href="#menu">↑ BACK TO MENU</a>
+            </div>
+
+            <p class="menu-footer-note">MADE FRESH • MADE TO MAKE YOU SMILE</p>
+        </div>
+    </section>
+
+    <!-- BOXES -->
+    <section class="boxes-section" id="boxes">
+        <div class="boxes-heading">
+            <span>MADE WITH LOVE</span>
+            <h2>Pick Your Happiness</h2>
+            <p>Every box has a little story and a lot of sweetness.</p>
+        </div>
+
+        <div class="box-showcase">
+            <input type="radio" name="box-slide" id="box1" checked>
+            <input type="radio" name="box-slide" id="box2">
+            <input type="radio" name="box-slide" id="box3">
+            <input type="radio" name="box-slide" id="box4">
+            <input type="radio" name="box-slide" id="box5">
+
+            <div class="box-stage">
+                <article class="showcase-item">
+                    <div class="showcase-image">
+                        <img src="salla.png" alt="Party Box">
+                    </div>
+                    <h3 class="box-name">Friends Basket</h3>
+                    <div class="showcase-details">
+                        <span>$20</span>
+                        <button type="button">ADD TO CART</button>
+                    </div>
+                </article>
+
+                <article class="showcase-item">
+                    <div class="showcase-image">
+                        <img src="image.png" alt="Love Box">
+                    </div>
+                    <h3 class="box-name">Single Box</h3>
+                    <div class="showcase-details">
+                        <span>$15</span>
+                        <button type="button">ADD TO CART</button>
+                    </div>
+                </article>
+
+                <article class="showcase-item">
+                    <div class="showcase-image">
+                        <img src="haram.png" alt="Chocolate Box">
+                    </div>
+                    <h3 class="box-name">Donut Tower</h3>
+                    <div class="showcase-details">
+                        <span>$18</span>
+                        <button type="button">ADD TO CART</button>
+                    </div>
+                </article>
+
+                <article class="showcase-item">
+                    <div class="showcase-image">
+                        <img src="box2.png" alt="Fruity Box">
+                    </div>
+                    <h3 class="box-name">Mix Box</h3>
+                    <div class="showcase-details">
+                        <span>$17</span>
+                        <button type="button">ADD TO CART</button>
+                    </div>
+                </article>
+
+                <article class="showcase-item">
+                    <div class="showcase-image">
+                        <img src="globox.png" alt="DONA Signature Box">
+                    </div>
+                    <h3 class="box-name">Sweet Gift Box</h3>
+                    <div class="showcase-details">
+                        <span>$22</span>
+                        <button type="button">ADD TO CART</button>
+                    </div>
+                </article>
+            </div>
+
+            <div class="prev-controls">
+                <label for="box5" class="box-arrow prev-1">&#10094;</label>
+                <label for="box1" class="box-arrow prev-2">&#10094;</label>
+                <label for="box2" class="box-arrow prev-3">&#10094;</label>
+                <label for="box3" class="box-arrow prev-4">&#10094;</label>
+                <label for="box4" class="box-arrow prev-5">&#10094;</label>
+            </div>
+
+            <div class="next-controls">
+                <label for="box2" class="box-arrow next-1">&#10095;</label>
+                <label for="box3" class="box-arrow next-2">&#10095;</label>
+                <label for="box4" class="box-arrow next-3">&#10095;</label>
+                <label for="box5" class="box-arrow next-4">&#10095;</label>
+                <label for="box1" class="box-arrow next-5">&#10095;</label>
+            </div>
+
+            <div class="box-counter"></div>
+        </div>
+
+        <p class="boxes-footer">A LITTLE BOX. A LOT OF HAPPINESS. ♡</p>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about-section" id="about">
+        <div class="about-donuts">
+            <span class="about-donut d1"></span>
+            <span class="about-donut d2"></span>
+            <span class="about-donut d3"></span>
+            <span class="about-donut d4"></span>
+            <span class="about-donut d5"></span>
+            <span class="about-donut d6"></span>
+            <span class="about-donut d7"></span>
+            <span class="about-donut d8"></span>
+            <span class="about-donut d9"></span>
+            <span class="about-donut d10"></span>
+            <span class="about-donut d11"></span>
+            <span class="about-donut d12"></span>
+        </div>
+
+        <div class="about-video">
+            <video autoplay muted loop playsinline>
+                <source src="tk.mp4" type="video/mp4">
+            </video>
+        </div>
+
+        <div class="about-content">
+            <span class="section-kicker">MORE THAN JUST A DONUT</span>
+            <h2>THE STORY OF DONA</h2>
+            <p class="about-intro">
+                A little sweetness can turn an ordinary moment into something special.
+            </p>
+            <p class="about-description">
+                At DONA, we bring together delightful flavors, soft freshly-made donuts and thoughtful details to create treats worth sharing. From your everyday little craving to your sweetest celebrations, every DONA moment is made to bring a smile.
+            </p>
+
+            <div class="about-values">
+                <div class="about-value">
+                    <strong>FRESHLY MADE</strong>
+                    <span>Prepared with care</span>
+                </div>
+                <div class="about-value">
+                    <strong>LOVELY FLAVORS</strong>
+                    <span>A taste for every mood</span>
+                </div>
+                <div class="about-value">
+                    <strong>MADE TO SHARE</strong>
+                    <span>Sweet moments together</span>
+                </div>
+            </div>
+
+            <span class="about-tagline">A Little Bite of Happiness.</span>
+            <a href="#menu" class="about-cta">DISCOVER OUR MENU</a>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact-section" id="contact">
+        <span class="section-kicker">WE WOULD LOVE TO HEAR FROM YOU</span>
+        <h2>LET'S CONNECT</h2>
+        <p class="contact-intro">
+            Have a question, a special request or a sweet idea? Get in touch with the DONA team. We are always happy to hear from you.
+        </p>
+
+        <div class="contact-cards">
+            <a href="#" class="contact-card" aria-label="DONA Instagram">
+                <span class="contact-icon">◎</span>
+                <strong>FOLLOW OUR JOURNEY</strong>
+                <span>Find us on Instagram</span>
+            </a>
+
+            <a href="#" class="contact-card" aria-label="DONA Facebook">
+                <span class="contact-icon">f</span>
+                <strong>STAY CONNECTED</strong>
+                <span>Follow DONA on Facebook</span>
+            </a>
+
+            <a href="mailto:info@dona.com" class="contact-card">
+                <span class="contact-icon">✉</span>
+                <strong>SEND US AN EMAIL</strong>
+                <span>info@dona.com</span>
+            </a>
+        </div>
+
+        <span class="contact-note">DONA • MADE FRESH, MADE WITH LOVE</span>
+    </section>
+
+    <!-- LOGIN JAVASCRIPT -->
+    <script>
+        // GET REGISTERED USERS
+        let users = JSON.parse(localStorage.getItem("donaUsers")) || [];
+
+        // LOGIN
+        document.getElementById("login-form").addEventListener("submit", function (e) {
+            e.preventDefault();
+
+            let username = document.getElementById("login-username").value.trim();
+            let password = document.getElementById("login-password").value;
+            let message = document.getElementById("login-message");
+
+            let user = users.find(function (item) {
+                return (
+                    item.username.toLowerCase() === username.toLowerCase() ||
+                    item.email.toLowerCase() === username.toLowerCase()
+                ) && item.password === password;
+            });
+
+            if (user) {
+                localStorage.setItem("donaCurrentUser", JSON.stringify({
+                    username: user.username,
+                    email: user.email
+                }));
+
+                message.style.color = "green";
+                message.textContent = "Login successful!";
+
+                setTimeout(function () {
+                    window.location.hash = "";
+                    updateLogin();
+                }, 700);
+            } else {
+                message.style.color = "#D94F86";
+                message.textContent = "Incorrect username or password.";
+            }
+        });
+
+        // UPDATE NAVBAR
+        function updateLogin() {
+            let currentUser = JSON.parse(localStorage.getItem("donaCurrentUser"));
+            let navLogin = document.getElementById("nav-login");
+
+            if (currentUser) {
+                navLogin.textContent = currentUser.username;
+                navLogin.href = "#";
+
+                navLogin.onclick = function (e) {
+                    e.preventDefault();
+                    localStorage.removeItem("donaCurrentUser");
+                    updateLogin();
+                };
+
+                navLogin.title = "Click to logout";
+            } else {
+                navLogin.textContent = "LOGIN";
+                navLogin.href = "#login-popup";
+                navLogin.onclick = null;
+                navLogin.title = "Login";
+            }
+        }
+
+        updateLogin();
+    </script>
+
+</body>
+</html>
